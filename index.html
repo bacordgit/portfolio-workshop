@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="기본기와 끝없는 배움을 추구하는 백엔드 개발자 포트폴리오">
+    <title>백엔드 개발자 포트폴리오</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="nav">
+        <div class="nav-inner">
+            <a href="#intro" class="logo">Portfolio</a>
+            <nav>
+                <a href="#intro">소개</a>
+                <a href="#projects">프로젝트</a>
+                <a href="#contact">연락처</a>
+                <button id="theme-toggle" class="theme-toggle" aria-label="다크모드 전환">🌙</button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- 소개 -->
+        <section id="intro" class="section intro">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <p class="eyebrow reveal">BACKEND DEVELOPER</p>
+                    <h1 class="reveal">기본기와 끝없는 배움을<br>추구하는 <span class="accent">백엔드 개발자</span>입니다.</h1>
+                    <p class="lead reveal">기능을 만들기 전에 "왜 이렇게 만들까"를 먼저 생각하고,<br>동시성과 데이터 정합성 같은 문제를 끝까지 파고듭니다.</p>
+                    <div class="stack reveal">
+                        <span>Java 21</span>
+                        <span>MySQL</span>
+                        <span>Redis</span>
+                    </div>
+                    <a href="#projects" class="btn reveal">프로젝트 보러가기 <span class="arrow">↓</span></a>
+                </div>
+                <aside class="facts reveal">
+                    <h3>Quick Look</h3>
+                    <dl>
+                        <dt>프로젝트</dt><dd>절약 챌린지 사이트</dd>
+                        <dt>담당</dt><dd>지출과 정산 파트</dd>
+                        <dt>구조</dt><dd>지출 서버 ↔ 사이트 서버 통신</dd>
+                        <dt>해결</dt><dd>비관적 락으로 동시성 문제 해결</dd>
+                        <dt>키워드</dt><dd>동시성 · JPQL · 기본기</dd>
+                    </dl>
+                </aside>
+            </div>
+        </section>
+
+        <!-- 프로젝트 -->
+        <section id="projects" class="section projects">
+            <div class="container">
+                <p class="eyebrow reveal">PROJECTS</p>
+                <h2 class="reveal">만들고, 부딪히고, 해결한 경험</h2>
+
+                <article class="card reveal">
+                    <header class="card-head">
+                        <div>
+                            <h3>절약 챌린지 사이트</h3>
+                            <p class="role">팀 프로젝트 · 지출과 정산 파트 담당</p>
+                        </div>
+                        <div class="stack small">
+                            <span>Java 21</span>
+                            <span>MySQL</span>
+                            <span>Redis</span>
+                        </div>
+                    </header>
+
+                    <div class="card-body">
+                    <div class="card-left">
+                    <p class="summary">방을 만들어 사람을 모으고 절약 챌린지를 진행하면, 챌린지 기간 동안의 지출을 바탕으로 누가 얼마나 절약했는지 순위를 매겨주는 서비스입니다. 지출 서버와 사이트 서버를 분리하고 두 서버가 서로 통신하도록 구성했습니다.</p>
+
+                    <div class="retro">
+                        <h4>회고</h4>
+                        <p>이번 프로젝트로 기본기에 대한 경험을 쌓을 수 있었고, 특히 JPQL의 중요성을 알게 되었습니다. 기능을 만들 때 새 테이블로 해결할지, 기존 테이블의 정보를 가공할지 고민하며 기능 구현 과정을 깊이 생각해 본 첫 프로젝트였습니다.</p>
+                    </div>
+
+                    <div class="gallery">
+                        <h4>서비스 이미지</h4>
+                        <div class="image-placeholder">이미지를 추가해주세요</div>
+                    </div>
+                    </div>
+
+                    <div class="flow">
+                        <div class="flow-item problem">
+                            <span class="flow-label">Problem</span>
+                            <h4>문제</h4>
+                            <p>2명 이상이 동시에 방을 나갈 때 이탈이 제대로 반영되지 않았습니다.</p>
+                        </div>
+                        <div class="flow-item solution">
+                            <span class="flow-label">Solution</span>
+                            <h4>해결</h4>
+                            <p><strong>비관적 락</strong>을 적용해 동시 요청이 순서대로 처리되도록 했습니다.</p>
+                        </div>
+                        <div class="flow-item result">
+                            <span class="flow-label">Result</span>
+                            <h4>성과</h4>
+                            <p>결제(지출) 서버와 챌린지 서버 간 통신을 구현했고, 동시성 처리에 신경 쓴 구조를 만들었습니다.</p>
+                        </div>
+                    </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 연락처 -->
+        <section id="contact" class="section contact">
+            <div class="container">
+                <p class="eyebrow reveal">CONTACT</p>
+                <h2 class="reveal">함께 일하고 싶으시다면</h2>
+                <div class="contact-links reveal">
+                    <a href="mailto:your-email@example.com" class="btn">이메일 보내기</a>
+                    <a href="https://github.com/your-id" class="btn ghost" target="_blank" rel="noopener">GitHub</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">© 2026 Portfolio</footer>
+
+    <script>
+        // 스크롤 시 요소 등장 애니메이션
+        const io = new IntersectionObserver((entries) => {
+            entries.forEach(e => {
+                if (e.isIntersecting) {
+                    e.target.classList.add('show');
+                    io.unobserve(e.target);
+                }
+            });
+        }, { threshold: 0.15 });
+        document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+        // 다크모드 (설정 저장)
+        const root = document.documentElement;
+        const btn = document.getElementById('theme-toggle');
+        const saved = localStorage.getItem('theme');
+        if (saved === 'dark') { root.dataset.theme = 'dark'; btn.textContent = '☀️'; }
+        btn.addEventListener('click', () => {
+            const dark = root.dataset.theme === 'dark';
+            root.dataset.theme = dark ? 'light' : 'dark';
+            btn.textContent = dark ? '🌙' : '☀️';
+            localStorage.setItem('theme', root.dataset.theme);
+        });
+    </script>
+</body>
+</html>
