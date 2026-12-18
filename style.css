@@ -129,6 +129,23 @@ h2 { font-size: 1.8rem; line-height: 1.4; font-weight: 800; margin-bottom: 24px;
     display: flex; align-items: center; justify-content: center; color: var(--muted);
 }
 
+/* 접기/펼치기 */
+.card-head { list-style: none; cursor: pointer; margin-bottom: 0; align-items: center; }
+.card-head::-webkit-details-marker { display: none; }
+.card[open] .card-head { margin-bottom: 20px; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+.teaser { margin-top: 8px; font-size: .93rem; color: var(--text); }
+.card[open] .teaser { display: none; }
+.head-side { display: flex; flex-direction: column; align-items: flex-end; gap: 12px; }
+.toggle { display: inline-flex; align-items: center; gap: 8px; color: var(--primary); font-weight: 700; font-size: .9rem; }
+.t-close { display: none; }
+.card[open] .t-open { display: none; }
+.card[open] .t-close { display: inline; }
+.chev { width: 9px; height: 9px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg) translateY(-2px); transition: transform .25s; }
+.card[open] .chev { transform: rotate(-135deg) translateY(-2px); }
+.card:not([open]):hover { border-color: var(--primary); }
+.card-body { animation: fadeIn .35s ease; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+
 /* 연락처 */
 .contact { text-align: center; }
 .contact h2 { margin-bottom: 20px; }
@@ -150,6 +167,7 @@ h2 { font-size: 1.8rem; line-height: 1.4; font-weight: 800; margin-bottom: 24px;
     h2 { font-size: 1.7rem; }
     .section { padding: 48px 0; }
     .hero-grid, .card-body { grid-template-columns: 1fr; }
+    .head-side { align-items: flex-start; }
     .card { padding: 28px 22px; }
     .flow { grid-template-columns: 1fr; }
     .nav nav { gap: 14px; }
