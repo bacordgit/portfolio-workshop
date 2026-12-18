@@ -129,6 +129,9 @@ h2 { font-size: 1.8rem; line-height: 1.4; font-weight: 800; margin-bottom: 24px;
     display: flex; align-items: center; justify-content: center; color: var(--muted);
 }
 
+.service-img { display: block; width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--line); transition: transform .2s; }
+.service-img:hover { transform: scale(1.01); }
+
 /* 접기/펼치기 */
 .card-head { list-style: none; cursor: pointer; margin-bottom: 0; align-items: center; }
 .card-head::-webkit-details-marker { display: none; }
